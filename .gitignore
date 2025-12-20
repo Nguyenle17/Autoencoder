@@ -1,6 +1,5 @@
 # dataset
 cifar-10-batches-bin/
-*.bin
 
 # generated features & weights
 features/
